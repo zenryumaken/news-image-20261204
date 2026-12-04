@@ -1,6 +1,8 @@
 # news-image-20261204
 
 [![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/zenryumaken/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/zenryumaken/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 The World in One Day — Friday 4 December 2026. A dense newspaper front page in one image: 30 stories from Friday 4 December 2026 — 13 illustrated main stories (3 large, 10 smaller), a numbered world map, a stats strip, a date-check box, and 17 numbered briefs. Every story was verified against reporting dated 4 December 2026 (Reuters, UN News, KCNA, and the day's wires); stories from other days were left out and are named in the date-check box.
 
