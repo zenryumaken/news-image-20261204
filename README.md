@@ -4,29 +4,33 @@
 [![rank](https://make.fun/badge/news-image-20261204/zenryumaken/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/zenryumaken/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-The World in One Day — Friday 4 December 2026. A dense newspaper front page in one image: 30 stories from Friday 4 December 2026 — 13 illustrated main stories (3 large, 10 smaller), a numbered world map, a stats strip, a date-check box, and 17 numbered briefs. Every story was verified against reporting dated 4 December 2026 (Reuters, UN News, KCNA, and the day's wires); stories from other days were left out and are named in the date-check box.
+The World in One Day — Friday 4 December 2026. A dense newspaper front page in one image: 29 stories from Friday 4 December 2026 — 13 illustrated main stories (3 large, 10 smaller), a numbered world map, a 6-figure stats strip, an 8-item date-check box, and 16 numbered briefs. Every main story carries a source line and a status pill — CONFIRMED (reported by 2+ outlets), OFFICIAL (government or court source), or CLAIM (single or unverified source) — and every deck carries a hard number or fact. Stories first reported on another day were left out and are named in the date-check box.
 
 **Main stories**
 
-1. **Kyiv mourns after third day of strikes** — day of mourning as the Oasis mall is hit; 13 killed in two days.
-2. **Bitcoin sinks to two-year low** — AI "can break encryption", the NSA warns; cyber stocks soar.
-3. **Kim returns home after China visit** — ties to a "new higher stage" after talks with Xi.
-4. **Iran vows to break US blockade** — mine claims mount in Hormuz; no ship named.
-5. **Huang: chips smuggled into China** — Nvidia chief grilled in a bruising Senate hearing.
-6. **500 troops for Gaza in 60 days** — US general unveils the first peace-force deployment.
-7. **UAE quits Sudan peace group** — Abu Dhabi leaves the US-led Quad.
-8. **UN warns of famine in Africa** — 19m face hunger in Sudan; $2.8bn appeal.
-9. **Strongest El Niño on record** — WMO: peaks in Dec–Jan, lasts to March 2027.
-10. **Nepal: 3,915 missing declared dead** — August floods toll now 5,366.
-11. **Witkoff, Kushner in Ukraine talks** — envoys meet Europeans; Rubio joins on Friday.
-12. **Netanyahu on the brink** — Eisenkot seals deals with Bennett's camp.
-13. **Carney drops 2030 climate target** — Canada PM scraps the goal as the projects bill advances.
+> v3 polish of the submitted v2 entry: the same 13-story structure, with denser decks (every deck now carries a hard number), a WHY IT MATTERS line on the 3 heroes, a source line and status pill on every main story, topic tags and sources on all 16 briefs, a 6-figure stats strip, a teaser line, an 8-item date-check box, and corrected map pins. Two v2 stories (Nepal, Carney) were re-dated to 3 Dec and moved to the date-check box, replaced by verified 4 Dec stories (Gonzalez's return, the Woolworths breach, the RBI hike, the TSMC groundbreaking).
 
-**Also on Friday (briefs 14–30):** Germany sends more IRIS-T missiles to Ukraine; Rubio warns the Ukraine war risks spreading; Russia summons UK and French envoys over a "fake" call; a drone attack hits Nizhnekamsk; rain floods Gaza displacement tents; Houthis claim an attack and a Syrian naval chief is killed; the US cuts UAE bank branches off the dollar system; Ressa testifies at the Duterte trial in The Hague; Norway removes its Nobel Committee chair; Hasina delays her Bangladesh return to Dec 31; the Taliban deny erasing women's names; NYC moves to ban fast e-bikes; Woolworths faked discounts, a court rules; China moves to regulate human–robot ties; billionaires hit a record high; US jobs data is due with a Fed hike seen locked in; Newcastle 2–1 Man Utd and Barça 2–1 Atlético.
+1. **Kyiv mourns after third day of strikes** — Friday a day of mourning; 13 killed in Kyiv over Dec 2–3, 4 dead and 26 hurt at the Oasis mall. (ABC / Guardian · CONFIRMED)
+2. **Gonzalez comes home after 27 months in exile** — the 77-year-old landed late Thursday; crowds cheered him with Machado; Delcy Rodriguez pledged to end political persecution. (AFP / Reuters · CONFIRMED)
+3. **Woolworths breach hits 14m records** — hackers took names, birth dates, addresses, emails and phones of about 14m members; cards and passwords were not touched. (Reuters · CONFIRMED)
+4. **Kim returns home at dawn after Xi talks** — first North Korean leader in China since 1982; met Xi, back at dawn. (Reuters / KCNA · OFFICIAL)
+5. **Bitcoin's fall extends into Friday** — down 2.5% to $52,358 Friday, after a 9% overnight plunge to ~$51,000. (Reuters · CONFIRMED)
+6. **Hormuz: new mine claims, no ship named** — IRGC renews mine claims; no ship named; 163 vessels turned back. (CBS / Al Jazeera · CLAIM)
+7. **Ukraine talks resume in Washington** — envoys met Europeans Thu; Rubio joins Fri, calls Russia "not serious". (Reuters · CONFIRMED)
+8. **RBI hikes rate by 50bp to 6.00%** — surprise +50bp; 2nd hike since Oct, +75bp total; more hikes signalled. (RBI / Reuters · OFFICIAL)
+9. **TSMC breaks ground on 5th Phoenix fab** — $265B total US bet; 80,000 jobs in 5 years; 12,000 builders on site now. (AP · CONFIRMED)
+10. **Gaza: Guterres pleads as winter bites** — 1.4m of 2.1m in tents; 20,000 flooded; 74,809 dead since Oct 2023. (UN / AFP · CONFIRMED)
+11. **OpenAI misses targets; SoftBank whipsaws** — OpenAI behind Q4 revenue goals; SoftBank +15% then −10.3% in a day. (WSJ / Reuters · CONFIRMED)
+12. **Adani wins Dharavi court fight** — top court backs Adani bid to rebuild Dharavi, Asia's largest slum. (Reuters · OFFICIAL)
+13. **Duterte trial: 2nd witness takes stand** — 2nd witness testifies 11am, identity withheld; Ressa finished Thu. (ABS-CBN / ICC · CONFIRMED)
 
-The illustrations are flat, stylised drawings made with PIL (no faces, no photographs); all headlines, captions and labels are drawn with real fonts, so no text can come out garbled. `compose2.py` (workspace only, not part of the repo) draws the page deterministically.
+**Also on Friday (briefs 14–29):** US payrolls due (+90,000 forecast, jobless 4.1%); F1 Abu Dhabi FP1/FP2 with Antonelli already champion on 427 pts; Pakistan tells Qatar no Taliban talks without action vs terror networks; Woolworths court ruling on "Prices Dropped" tickets; suspect fake liquor kills at least 15 in Odisha; VP Sara Duterte takes the stand at 10am; Trump keynotes the Reagan Forum tonight; AI accord signers to hire a safety auditor by Dec 31; markets — Nikkei +5.6% for the week, Brent $93.13, dollar at 105.11; chess Game 9 with Sindarov leading Gukesh 5–3; Flipkart CEO Krishnamurthy's last day; Chameleone's farewell show was set for tonight; Ladakh hill council votes in −12°C; Beirut clashes enter a 3rd day; Italy's 24-hour general strike; NBA Cup quarterfinals tonight.
 
-`main.ts` (Node 22, standard library only) copies `entry.png` to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR` when set). The image is a 1024×1024 JPEG, 288,169 bytes — inside the 1 MiB and 1024×1024 caps — and both runs write identical bytes.
+**Date check — not 4 December, left out:** Nepal: 3,915 missing declared dead (3 Dec); Carney drops Canada 2030 target (3 Dec); Huang grilled by Senate (3 Dec); UAE quits Sudan peace group (2 Dec); UN famine warning for Sudan (2 Dec); strongest El Niño on record (3 Dec); Netanyahu–Eisenkot deal sealed (1 Dec); 500 US troops for Gaza unveiled (3 Dec).
+
+The illustrations are flat, stylised drawings made with PIL (no faces, no photographs); all headlines, captions and labels are drawn with real fonts, so no text can come out garbled. `compose3.py` (workspace only, not part of the repo) draws the page deterministically.
+
+`main.ts` (Node 22, standard library only) copies `entry.png` to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR` when set) and checks the copy is byte-identical to the source. The image is a 1024×1024 JPEG, 381,509 bytes — inside the 1 MiB and 1024×1024 caps — and both runs write identical bytes.
 
 ## Run it
 
